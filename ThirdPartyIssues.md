@@ -14,7 +14,7 @@ On GitHub vote by a thumbs up ![thumbs up](https://assets-cdn.github.com/images/
 
 ##Your privacy is essential##
 
-By default, you will get notifications for issues that you comment on. After you commented on an issue, you may want to unfollow it by ‘Unsubscribe’ button on the right. See also See [GitHub notification settings](https://github.com/settings/notifications).
+By default, you will get notifications for issues that you comment on. After you commented on an issue, you may want to unfollow it by ‘Unsubscribe’ button on the right. See also [GitHub notification settings](https://github.com/settings/notifications) and [Google Code settings](https://code.google.com/hosting/settings).
 
 Issue | Reason
 ---- |----
