@@ -10,7 +10,7 @@ If you vote for an issue, by default you will receive automated emails on change
 
 ##Voting##
 
-On GitHub vote by a thumbs up ![thumbs up](https://assets-cdn.github.com/images/icons/emoji/unicode/1f44d.png){:height="25px" width="20px"} reaction. However, watch out: Reactions are per-comment. Choose an existing comment that supports a fix. (For reactions click at the smiley face near the top right corner of a comment.) Do not ‘vote’ by Star button at the top right corner.
+On GitHub vote by a thumbs up ![thumbs up](https://assets-cdn.github.com/images/icons/emoji/unicode/1f44d.png) reaction. However, watch out: Reactions are per-comment. Choose an existing comment that supports a fix. (For reactions click at the smiley face near the top right corner of a comment.) Do not ‘vote’ by Star button at the top right corner.
 
 ##Your privacy is essential##
 
