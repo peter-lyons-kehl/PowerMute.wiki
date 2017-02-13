@@ -1,1 +1,1 @@
-Welcome to the PowerMute wiki!
+Please see the [main page](../).
