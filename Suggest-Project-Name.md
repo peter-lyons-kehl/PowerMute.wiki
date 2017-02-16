@@ -4,10 +4,11 @@ This is a GMail add-on. It works already. The next step is about a higher pictur
 
 Proposed words for its name
 
-Auto Power Smart
-Assist Assistant Bot Schedule Scheduler
-Mute Snooze Focus
-Purge Sort
-"Follow Up"
-SuperStar
+ * Auto Power Smart
+ * Assist Assistant Bot Schedule Scheduler Control Select
+ * Mute Snooze Focus
+ * Purge Sort
+ * "Follow Up"
+ * SuperStar
+
 Please, suggest names. Consider other words, too.
