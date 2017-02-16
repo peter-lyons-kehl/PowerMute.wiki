@@ -11,4 +11,4 @@ Proposed words for its name
  * "Follow Up"
  * SuperStar
 
-Please, suggest names. Consider other words, too.
+Please, suggest other words and names (by editing this page).
