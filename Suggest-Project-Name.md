@@ -11,4 +11,6 @@ Proposed words for its name
  * "Follow Up"
  * SuperStar
 
+ * GMate, GPal
+
 Please, suggest other words and names (by editing this page).
