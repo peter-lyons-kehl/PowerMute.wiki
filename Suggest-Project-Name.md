@@ -6,7 +6,7 @@ Proposed words for its name
 
  * Auto Power Smart
  * Assist Assistant Bot Schedule Scheduler Select
- * Mute Snooze Focus
+ * Mute Snooze
  * Purge Sort
  * "Follow Up"
  * SuperStar
@@ -16,13 +16,17 @@ Proposed words for its name
  * GAssist (yes on GitHub, but a genetic SW exists)
  * GFocus
 
+Ge-Ma-eil
+GHoney, Goney
+GDone
+
 Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
  * Gear
  * GControl, GTricks, GTrick, GForce
  * FocusG
- * GCom, GFlow
- * PowerG, GSmart, GNow
+ * GCom, GFlow, GRail
+ * PowerG, GPower, GSmart, GNow
  * GSuite, GScripts
 
 Please, suggest other words and names (by editing this page).
