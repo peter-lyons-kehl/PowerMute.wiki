@@ -5,12 +5,20 @@ This is a GMail add-on. It works already (setup instructions are coming). The ne
 Proposed words for its name
 
  * Auto Power Smart
- * Assist Assistant Bot Schedule Scheduler Control Select
+ * Assist Assistant Bot Schedule Scheduler Select
  * Mute Snooze Focus
  * Purge Sort
  * "Follow Up"
  * SuperStar
 
+ * GCharge, GControl
+ * GFlow
+
+Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
+ * Gear
+ * GTricks, GTrick, GForce, GCom
+ * PowerG
+ * GSuite, GScripts
 
 Please, suggest other words and names (by editing this page).
