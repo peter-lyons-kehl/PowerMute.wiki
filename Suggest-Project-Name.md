@@ -25,7 +25,7 @@ Already taken (on GitHub, blogs, trade mark...)
  * Gear
  * GControl, GTricks, GTrick, GForce
  * FocusG
- * GCom, GFlow, GRail
+ * GCom, GFlow, GRail, Gone
  * PowerG, GPower, GSmart, GNow
  * GSuite, GScripts
 
