@@ -11,14 +11,18 @@ Proposed words for its name
  * "Follow Up"
  * SuperStar
 
- * GCharge, GControl
- * GFlow
+ * GCharge
+ * GOnce
+ * GAssist (yes on GitHub, but a genetic SW exists)
+ * GFocus
 
 Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
  * Gear
- * GTricks, GTrick, GForce, GCom
- * PowerG
+ * GControl, GTricks, GTrick, GForce
+ * FocusG
+ * GCom, GFlow
+ * PowerG, GSmart, GNow
  * GSuite, GScripts
 
 Please, suggest other words and names (by editing this page).
