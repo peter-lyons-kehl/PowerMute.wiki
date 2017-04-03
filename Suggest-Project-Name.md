@@ -5,7 +5,9 @@ This is a GMail add-on. It works already (setup instructions are coming). The ne
 Proposed words for its name
  * Gaccelerate
  * Goalition
- * GUnion
+ * Gonnect
+ * GUnion - twitter taken; https://twitter.com/hashtag/gunion rare
+
  * GAlliance
  * GAssist
  * GExcel - many
@@ -30,16 +32,17 @@ Proposed words for its name
 
 Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
+ * GNet
  * Gear
  * GControl, GTricks, GTrick, GForce, GStar
  * FocusG
- * GCom, GFlow, GStream, GRail, GTrack, Gone
+ * Gauto, GCom, GFlow, GStream, GRail, GTrack, Gone
  * PowerG, GPower, GSmart, GNow
  * GSuite, GScripts
  * GPA (G. a/c since 2013, no activity), GAlly (G. since 2011, had activity)
  * GFast
  * GAct (G. org.)
- * GWin, Geasy, Gease
+ * GWin, Geasy, Gease, GLight
  * GTop (G. a/c, no activity)
  * GRoup (G. a/c, no activity)
  * Goop, Goodies
