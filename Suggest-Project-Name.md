@@ -3,16 +3,17 @@ Do you use GMail? Would you like to influence it?
 This is a GMail add-on. It works already (setup instructions are coming). The next step is about a higher picture and long-term: Choosing the name. Not only for one add-on, but for a community.
 
 Proposed words for its name
+ * Gaccelerate
  * Goalition
  * GUnion
  * GAlliance
- * Gaccelerate
  * GAssist
  * GExcel - many
  * GExceed
  * Gooperation, Gooperative
 
  * Gommunity - .com exists
+ * Gommune
  * Gadvance - SW and Twitter a/c exists
 
  * Auto Power Smart
@@ -32,7 +33,7 @@ Already taken (on GitHub, blogs, trade mark...)
  * Gear
  * GControl, GTricks, GTrick, GForce, GStar
  * FocusG
- * GCom, GFlow, GRail, Gone
+ * GCom, GFlow, GStream, GRail, GTrack, Gone
  * PowerG, GPower, GSmart, GNow
  * GSuite, GScripts
  * GPA (G. a/c since 2013, no activity), GAlly (G. since 2011, had activity)
@@ -41,6 +42,6 @@ Already taken (on GitHub, blogs, trade mark...)
  * GWin, Geasy, Gease
  * GTop (G. a/c, no activity)
  * GRoup (G. a/c, no activity)
- * Goop
+ * Goop, Goodies
 
 Please, suggest other words and names (by editing this page).
