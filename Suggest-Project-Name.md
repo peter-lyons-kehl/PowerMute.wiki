@@ -13,17 +13,18 @@ Proposed words for its name
 
  * GCharge
  * GOnce
- * GAssist (yes on GitHub, but a genetic SW exists)
+ * GAssist (available on GitHub, but a genetic SW exists)
  * GFocus
 
-Ge-Ma-eil
-GHoney, Goney
-GDone
+Sounds
+* Ge-Ma-eil
+* GHoney, Goney
+* GDone
 
 Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
  * Gear
- * GControl, GTricks, GTrick, GForce
+ * GControl, GTricks, GTrick, GForce, GStar
  * FocusG
  * GCom, GFlow, GRail, Gone
  * PowerG, GPower, GSmart, GNow
