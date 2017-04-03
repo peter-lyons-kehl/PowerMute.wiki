@@ -16,11 +16,6 @@ Proposed words for its name
  * GAssist (available on GitHub, but a genetic SW exists)
  * GFocus
 
-Sounds
-* Ge-Ma-eil
-* GHoney, Goney
-* GDone
-
 Already taken (on GitHub, blogs, trade mark...)
  * GMate, GPal
  * Gear
@@ -29,5 +24,7 @@ Already taken (on GitHub, blogs, trade mark...)
  * GCom, GFlow, GRail, Gone
  * PowerG, GPower, GSmart, GNow
  * GSuite, GScripts
+ * GPA (G. a/c since 2013, no activity), GAlly (G. since 2011, had activity)
+ * GAct (G. org.)
 
 Please, suggest other words and names (by editing this page).
